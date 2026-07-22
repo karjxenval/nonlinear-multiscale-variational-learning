@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or its numerical outputs, please cite the associated
+  paper and this repository.
+title: Numerical validation for scale-robust variational learning of nonlinear multiscale PDEs
+type: software
+authors:
+  - family-names: Katende
+    given-names: Ronald
+    email: rkatende@kab.ac.ug
+version: 1.0.0
+date-released: 2026-07-22
+repository-code: https://github.com/karjxenval/nonlinear-multiscale-variational-learning
+license: MIT
+keywords:
+  - multiscale PDEs
+  - variational learning
+  - primal-dual certification
+  - Rademacher complexity
+  - periodic homogenization

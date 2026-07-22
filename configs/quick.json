@@ -1,0 +1,92 @@
+{
+  "seed": 20260717,
+  "experiments": [
+    "epsilon_scaling",
+    "N_scaling",
+    "collapse",
+    "dimension_nonlinearity",
+    "concentration",
+    "primal_dual_certificate"
+  ],
+  "kappa": 1.0,
+  "epsilon_values": [
+    0.125,
+    0.0625,
+    0.03125,
+    0.015625,
+    0.0078125,
+    0.00390625
+  ],
+  "epsilon_scaling_N": 1024,
+  "N_scaling_eps": 0.0078125,
+  "N_values": [
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "sample_replicates": 6,
+  "rademacher_signs": 1200,
+  "bootstrap_replicates": 500,
+  "collapse_epsilon_values": [
+    0.125,
+    0.03125,
+    0.0078125
+  ],
+  "collapse_N_values": [
+    256,
+    1024,
+    2048
+  ],
+  "collapse_replicates": 4,
+  "collapse_signs": 600,
+  "dimensions": [
+    1,
+    2,
+    3
+  ],
+  "nonlinear_gammas": [
+    0.0,
+    0.4,
+    0.8
+  ],
+  "dimension_epsilon_values": [
+    0.125,
+    0.0625,
+    0.03125,
+    0.015625
+  ],
+  "dimension_N": 1024,
+  "dimension_replicates": 4,
+  "dimension_signs": 600,
+  "concentration_epsilon_values": [
+    0.125,
+    0.03125,
+    0.0078125
+  ],
+  "concentration_N_values": [
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "concentration_trials": 500,
+  "population_quadrature_points": 65536,
+  "pde_epsilon_values": [
+    0.125,
+    0.0625,
+    0.03125
+  ],
+  "pde_widths": [
+    4,
+    8,
+    12
+  ],
+  "pde_forcing": 1.0,
+  "reference_grid_cells": 4096,
+  "certificate_quadrature_points": 4096,
+  "corrector_grid_size": 16384
+}
